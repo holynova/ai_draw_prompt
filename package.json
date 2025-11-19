@@ -1,0 +1,12 @@
+{
+  "name": "image-prompt-crawler",
+  "version": "1.0.0",
+  "description": "Crawler for imageprompt.org",
+  "main": "crawler.js",
+  "scripts": {
+    "start": "node crawler.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
